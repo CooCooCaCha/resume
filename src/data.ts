@@ -35,7 +35,7 @@ const resumeData: ResumeData = {
         "Built apps and backend services for our clinical risk assessment platform, focused on cancer prevention and early detection.",
       title: "Principal Software Engineer",
       startYear: 2022,
-      endYear: "present",
+      endYear: 2026,
       promotions: [
         {
           title: "Senior Software Engineer",
